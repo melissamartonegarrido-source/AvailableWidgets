@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Shared Drive",
+    "url": "https://drive.google.com"
+  },
+  {
+    "label": "Gmail",
+    "url": "https://mail.google.com"
+  },
+  {
+    "label": "Google Calendar",
+    "url": "https://calendar.google.com"
+  },
+  {
+    "label": "Google Classroom",
+    "url": "https://classroom.google.com"
+  },
+  {
+    "label": "Forms",
+    "url": "https://forms.google.com"
+  },
+  {
+    "label": "Docs",
+    "url": "https://docs.google.com"
+  },
+  {
+    "label": "Slides",
+    "url": "https://slides.google.com"
+  },
+  {
+    "label": "Technology Help",
+    "url": "https://support.google.com"
+  }
+]

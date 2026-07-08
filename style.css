@@ -1,0 +1,115 @@
+
+:root{
+  --primary:#174A8B;
+  --primary-dark:#103963;
+  --border:#d9d9d9;
+  --text:#222;
+  --muted:#666;
+  --soft:#f5f7fb;
+}
+*{box-sizing:border-box}
+html,body{
+  margin:0;
+  padding:0;
+  background:transparent;
+  overflow:hidden;
+  font-family:Arial, Helvetica, sans-serif;
+  color:var(--text);
+}
+.widget{
+  width:100%;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+}
+.header{
+  background:var(--primary);
+  color:#fff;
+  padding:14px 18px;
+  font-size:26px;
+  font-weight:700;
+  line-height:1.2;
+}
+.content{padding:20px 22px}
+.label{
+  color:var(--primary);
+  font-size:19px;
+  font-weight:700;
+  margin-bottom:12px;
+}
+.big-number{
+  font-size:54px;
+  font-weight:800;
+  color:var(--primary);
+  line-height:1;
+  margin:8px 0;
+}
+.main-text{
+  font-size:22px;
+  line-height:1.45;
+  margin:0 0 14px 0;
+}
+.secondary-text{
+  font-size:19px;
+  line-height:1.45;
+  color:#444;
+  margin:0;
+}
+.small{
+  font-size:15px;
+  color:var(--muted);
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2, minmax(0,1fr));
+  gap:10px;
+}
+.link-card,.mini-card{
+  background:var(--soft);
+  border:1px solid #e4e8ef;
+  border-radius:10px;
+  padding:12px;
+  font-size:17px;
+  font-weight:700;
+}
+.link-card a{color:var(--primary); text-decoration:none}
+.list-item{
+  border-bottom:1px solid #ececec;
+  padding:10px 0;
+  font-size:18px;
+}
+.list-item:last-child{border-bottom:0}
+input,textarea,button{
+  font-family:Arial, Helvetica, sans-serif;
+  font-size:16px;
+}
+input,textarea{
+  width:100%;
+  border:1px solid #ccc;
+  border-radius:8px;
+  padding:10px;
+  margin:6px 0 12px;
+}
+button{
+  background:var(--primary);
+  color:#fff;
+  border:0;
+  border-radius:8px;
+  padding:10px 14px;
+  font-weight:700;
+  cursor:pointer;
+}
+.footer{
+  border-top:1px solid #e3e3e3;
+  padding:10px 18px;
+  text-align:right;
+  color:var(--muted);
+  font-size:14px;
+}
+@media(max-width:500px){
+  .header{font-size:22px}
+  .main-text{font-size:19px}
+  .grid{grid-template-columns:1fr}
+  .big-number{font-size:44px}
+}
