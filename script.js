@@ -58,8 +58,7 @@ async function render(){
       const d=daysUntil(data.targetDate);
       html=`<div class="label">${data.eventName}</div>
             <div class="big-number">${d}</div>
-            <p class="secondary-text">${d===1?"day":"days"} remaining</p>
-            <p class="small">Edit data/countdown.json to change the event.</p>`;
+            <p class="secondary-text">${d===1?"day":"days"} remaining</p>`;
     }
     if(t==="quote"){
       const p=pick(await loadJSON("../data/quotes.json"));
@@ -75,7 +74,7 @@ async function render(){
       const p=pick(await loadJSON("../data/brain-teasers.json"));
       html=`<div class="label">Brain Teaser #${p.number}</div>
             <p class="main-text">${p.item.question}</p>
-            <details><summary class="secondary-text">Show answer</summary><p class="secondary-text">${p.item.answer}</p></details>`;
+            <details><summary class="secondary-text">Show answer</summary><p class="secondary-text answer">${p.item.answer}</p></details>`;
     }
     if(t==="literary-device"){
       const p=pick(await loadJSON("../data/literary-devices.json"));

@@ -1,38 +1,26 @@
 [
   {
-    "time": "7:45\u20138:30",
-    "label": "Period 1"
+    "time": "8:00 - 8:50",
+    "label": "1st Period"
   },
   {
-    "time": "8:33\u20139:18",
-    "label": "Period 2"
+    "time": "8:55 - 9:45",
+    "label": "2nd Period"
   },
   {
-    "time": "9:21\u201310:06",
-    "label": "Period 3"
+    "time": "9:50 - 10:40",
+    "label": "3rd Period"
   },
   {
-    "time": "10:09\u201310:54",
-    "label": "Period 4"
+    "time": "10:45 - 11:35",
+    "label": "4th Period"
   },
   {
-    "time": "10:57\u201311:42",
-    "label": "Lunch / Advisory"
+    "time": "12:25 - 1:15",
+    "label": "5th Period"
   },
   {
-    "time": "11:45\u201312:30",
-    "label": "Period 5"
-  },
-  {
-    "time": "12:33\u20131:18",
-    "label": "Period 6"
-  },
-  {
-    "time": "1:21\u20132:06",
-    "label": "Period 7"
-  },
-  {
-    "time": "2:09\u20132:45",
-    "label": "Flex / Dismissal"
+    "time": "1:20 - 2:10",
+    "label": "6th Period"
   }
 ]

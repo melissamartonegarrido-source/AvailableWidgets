@@ -1,5 +1,10 @@
 [
   {
+    "term": "Metaphor",
+    "definition": "A comparison between two unlike things without using like or as.",
+    "example": "The classroom was a zoo before the bell rang."
+  },
+  {
     "term": "Foreshadowing",
     "definition": "Hints or clues that suggest what may happen later in a story.",
     "example": "Dark clouds appear before an important conflict."
@@ -8,11 +13,6 @@
     "term": "Imagery",
     "definition": "Descriptive language that appeals to the senses.",
     "example": "The icy wind stung her cheeks."
-  },
-  {
-    "term": "Metaphor",
-    "definition": "A comparison between two unlike things without using like or as.",
-    "example": "The classroom was a zoo before the bell rang."
   },
   {
     "term": "Simile",
@@ -41,7 +41,7 @@
   },
   {
     "term": "Tone",
-    "definition": "The author's attitude toward the subject.",
+    "definition": "The author's attitude toward a subject.",
     "example": "Word choice can make a passage sound hopeful, angry, or nervous."
   },
   {

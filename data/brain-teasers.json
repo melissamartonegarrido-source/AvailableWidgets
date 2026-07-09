@@ -1,11 +1,11 @@
 [
   {
-    "question": "I speak without a mouth and hear without ears. What am I?",
-    "answer": "An echo."
-  },
-  {
     "question": "What has keys but cannot open locks?",
     "answer": "A piano."
+  },
+  {
+    "question": "I speak without a mouth and hear without ears. What am I?",
+    "answer": "An echo."
   },
   {
     "question": "What gets wetter the more it dries?",
@@ -32,11 +32,11 @@
     "answer": "A bottle."
   },
   {
-    "question": "What comes once in a minute, twice in a moment, but never in a thousand years?",
-    "answer": "The letter M."
-  },
-  {
     "question": "The more you take, the more you leave behind. What are they?",
     "answer": "Footsteps."
+  },
+  {
+    "question": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+    "answer": "The letter M."
   }
 ]

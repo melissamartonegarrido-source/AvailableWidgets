@@ -1,19 +1,23 @@
 [
   {
-    "label": "Shared Drive",
+    "label": "Google Classroom",
+    "url": "https://classroom.google.com"
+  },
+  {
+    "label": "School Calendar",
+    "url": "https://calendar.google.com"
+  },
+  {
+    "label": "Resources",
+    "url": "https://drive.google.com"
+  },
+  {
+    "label": "Teacher Drive",
     "url": "https://drive.google.com"
   },
   {
     "label": "Gmail",
     "url": "https://mail.google.com"
-  },
-  {
-    "label": "Google Calendar",
-    "url": "https://calendar.google.com"
-  },
-  {
-    "label": "Google Classroom",
-    "url": "https://classroom.google.com"
   },
   {
     "label": "Forms",
@@ -26,9 +30,5 @@
   {
     "label": "Slides",
     "url": "https://slides.google.com"
-  },
-  {
-    "label": "Technology Help",
-    "url": "https://support.google.com"
   }
 ]
